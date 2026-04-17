@@ -1,0 +1,17 @@
+{
+  "name": "najez-app",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Najez app — web + backend integrating Najiz (Saudi MoJ) judicial cases API",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "dev:api": "pnpm --filter @najez/api start:dev",
+    "dev:web": "pnpm --filter @najez/web dev"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
